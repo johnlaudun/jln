@@ -1,0 +1,30 @@
+---
+layout: default
+title: Home
+---
+
+
+<div class="blog">
+  {% for post in paginator.posts %}
+  <article class="post">
+    <h2 class="post-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <time class="post-meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%A, %B %-d, %Y" }}</time>
+    <div class="post-body">
+      {{ post.content }}
+    </div>
+  </article>
+  {% endfor %}
+
+  <nav class="pagination">
+    {% if paginator.previous_page %}
+      <a href="{{ paginator.previous_page_path | relative_url }}">&larr; Newer Posts</a>
+    {% else %}
+      <span class="disabled">&larr; Newer Posts</span>
+    {% endif %}
+    {% if paginator.next_page %}
+      <a href="{{ paginator.next_page_path | relative_url }}">Older Posts &rarr;</a>
+    {% else %}
+      <span class="disabled">Older Posts &rarr;</span>
+    {% endif %}
+  </nav>
+</div>
