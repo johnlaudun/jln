@@ -4,15 +4,25 @@ title: About Me
 weight: 1
 ---
 
-*There's a short version, and a longer version. There's also a photo, but it's at the bottom, so you don't have to look at it unless you really want to.*
-
 # About (Me)
 
-## Short Version (in Third Person)
+*Biographies are below*
+
+I am a researcher focused on exploring how people create worlds in and through  stories based on shared understanding (ideas). I use both qualitative and quantitative methods in my approach to exploring how stories are embedded in everyday discourse and how those stories in turn cascade across socio-cultural networks both online and offline (and across time and space). 
+
+In over 50 peer-reviewed publications I have examined how ideas are embedded in narrative ([2023](portfolio/publications/Laudun-2023-weathering.pdf)), how narratives are transformed as they pass through networks ([2020](portfolio/publications/laudun-2020-clowns.pdf)), and how narratives and the ideas they contain create social realities ([2012](portfolio/publications/Laudun-2012-rayne.pdf)) as well as economic opportunities ([2016](https://bookshop.org/p/books/the-amazing-crawfish-boat-john-laudun/cb503047e6976c80); [first three chapters](portfolio/publications/Laudun-2016-first_3_chapters.pdf)).
+
+In addition to my published work in academic journals and edited volumes (some of which have been translated into Chinese and French), I have been cited or interviewed in newspapers like the _New York Times_, the _L.A. Times_, and _The Philadelphia Inquirer_ as well as public television documentaries and podcasts. I have been a Jacob K. Javits Fellow, a MacArthur Scholar, a fellow at the EVIA Digital Archive, and a researcher at UCLA’s Institute for Pure and Applied Mathematics. 
+
+I am currently a [professor at UL-Lafayette](ul-profile.md), where I [teach courses](https://johnlaudun.net/teaching/) on folklore, digital culture(s), text analytics, and narrative games. I have served as a major advisor to students pursuing PhDs and MAs in folklore studies, literary studies, creative writing, Francophone studies, and architecture.
+
+During a two-year leave of absence in 2020--2022, I was a professor of social informatics with the U.S. Army's TRADOC. I was part of a team that developed a curriculum and a course for senior civilian and military leaders on the role that human information systems play in Information Advantage (IA) and Multi-Domain Operations (MDO). I also helped revise ADP 3-13 _Information_.
+
+## Short Bio (in Third Person)
 
 John Laudun is Professor of English at the University of Louisiana, where his research focuses on computational models of discourse, especially narratives, and how they cascade through socio-cultural networks both online and off. In addition to his work on folk narrative and the intellectual history of folklore studies, he has published an ethnographic study, _The Amazing Crawfish Boat_ (University Press of Mississippi, 2016), that uses actor-network theory to understand creativity and tradition among craftsmen and farmers living and working on a Louisiana landscape. His work has appeared in a variety of academic journals and edited volumes, and he has been cited or interviewed in newspapers like the *New York Times* and the *L.A. Times* as well as public television documentaries. He has been a Jacob K. Javits Fellow, a MacArthur Scholar, a fellow at the EVIA Digital Archive, a fellow with the  Institute on Network Studies in the Humanities, and a senior researcher at UCLA's Institute for Pure and Applied Mathematics. He has published over 30 peer-review papers, a number of which have been translated into French and Chinese. He has served as a major advisor to students pursuing PhDs and MAs in folklore studies, literary studies, creative writing, Francophone studies, and architecture. In addition, he recently worked with the U.S. Army’s TRADOC command to develop programming for senior civilian and military leaders on the role that human information systems play in information advantage. 
 
-## Longer Version (in First Person)
+## Longer Bio (in First Person)
 
 My work in quantitative humanities / cultural analytics / folklore studies is focused on understanding the role that narrative plays in the nature and spread of online and offline texts. My principal interest is in understanding how stories are constructed, deployed, and received both because of the ways narrative activates certain dimensions of our brains and the ways that narrative as one of many modes of discourse seems able to make words stick together as they travel across social networks. My focus on the somewhat larger horizon of discourse, as opposed to strictly narrative, is the outcome of years of close examination of actual vernacular texts as they passed between individuals both in face-to-face interaction and online.
 
